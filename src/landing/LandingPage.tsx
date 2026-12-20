@@ -18,9 +18,9 @@ import './landing.css';
 
 export const LandingPage: React.FC = () => {
   return (
-    <div className="landing-page min-h-screen overflow-x-clip bg-slate-950 text-[#111827]">
-      {/* Seamless Dark Frosted-Glass Top Navigation */}
-      <header className="sticky top-0 z-50 border-b border-white/10 bg-slate-950/90 text-white shadow-lg shadow-slate-950/15 backdrop-blur-xl">
+    <div className="landing-page min-h-screen overflow-x-clip bg-slate-950 pt-[65px] text-[#111827] sm:pt-[73px]">
+      {/* Fixed Dark Frosted-Glass Top Navigation */}
+      <header className="fixed top-0 right-0 left-0 z-50 border-b border-white/10 bg-slate-950/90 text-white shadow-lg shadow-slate-950/15 backdrop-blur-xl">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3 sm:px-6 sm:py-3.5">
           <div className="flex min-w-0 items-center gap-2.5 sm:gap-3">
             <img
