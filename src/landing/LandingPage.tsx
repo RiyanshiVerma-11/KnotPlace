@@ -18,9 +18,9 @@ import './landing.css';
 
 export const LandingPage: React.FC = () => {
   return (
-    <div className="landing-page min-h-screen overflow-x-hidden bg-slate-950 text-[#111827]">
+    <div className="landing-page min-h-screen overflow-x-clip bg-slate-950 text-[#111827]">
       {/* Seamless Dark Frosted-Glass Top Navigation */}
-      <header className="sticky top-0 z-30 border-b border-white/10 bg-slate-950/75 text-white backdrop-blur-md">
+      <header className="sticky top-0 z-50 border-b border-white/10 bg-slate-950/90 text-white shadow-lg shadow-slate-950/15 backdrop-blur-xl">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3 sm:px-6 sm:py-3.5">
           <div className="flex min-w-0 items-center gap-2.5 sm:gap-3">
             <img
@@ -83,13 +83,8 @@ export const LandingPage: React.FC = () => {
           className="pointer-events-none absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-slate-950 to-transparent"
         />
 
-        <div className="relative z-10 mx-auto max-w-7xl px-4 pt-6 pb-12 sm:px-6 sm:pt-8 sm:pb-14 lg:pt-10 lg:pb-16">
+        <div className="relative z-10 mx-auto max-w-7xl px-4 pt-8 pb-12 sm:px-6 sm:pt-12 sm:pb-14 lg:pt-14 lg:pb-16">
           <div className="max-w-2xl space-y-5 sm:space-y-6">
-            <div className="inline-flex max-w-full items-center gap-2 rounded-full border border-white/15 bg-slate-900/65 px-3 py-1.5 text-[11px] font-semibold text-amber-200 shadow-lg backdrop-blur-xl sm:px-3.5 sm:text-xs">
-              <span className="h-2 w-2 shrink-0 rounded-full bg-emerald-400" />
-              <span>2D thermal PDE &amp; constraint solver for 400+ winter guests</span>
-            </div>
-
             <h1 className="font-display text-3xl leading-[1.08] font-semibold tracking-tight text-white sm:text-5xl lg:text-6xl">
               Seat 400 winter guests without freezing Grandma or seating rival uncles together.
             </h1>
@@ -145,7 +140,7 @@ export const LandingPage: React.FC = () => {
       </section>
 
       {/* Dedicated Section 2: Studio Preview & Capabilities Showcase */}
-      <section id="studio-preview" className="border-b border-slate-800 bg-slate-950 py-12 sm:py-16">
+      <section id="studio-preview" className="scroll-mt-20 border-b border-slate-800 bg-slate-950 py-12 sm:py-16">
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
             <div className="max-w-2xl space-y-2">
@@ -252,7 +247,7 @@ export const LandingPage: React.FC = () => {
       </section>
 
       {/* Bento Showcase Cards with Real Unblurred Photography & Micro-Diagrams */}
-      <section id="constraints" className="bg-[#F7F9FC] py-12 sm:py-16">
+      <section id="constraints" className="scroll-mt-20 bg-[#F7F9FC] py-12 sm:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
           <div className="max-w-2xl space-y-2">
             <h2 className="font-display text-2xl font-semibold text-slate-900 sm:text-3xl">
@@ -423,7 +418,7 @@ export const LandingPage: React.FC = () => {
       </section>
 
       {/* Venue Presets Section */}
-      <section id="venues" className="border-t border-slate-200 bg-white py-12 sm:py-16">
+      <section id="venues" className="scroll-mt-20 border-t border-slate-200 bg-white py-12 sm:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div>
