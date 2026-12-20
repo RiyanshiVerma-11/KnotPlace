@@ -262,3 +262,11 @@ sam deploy --guided --stack-name knotplace-winter-hacks
 ```
 
 Set `VITE_AWS_API_URL` in AWS Amplify to the SAM `ApiUrl` output and configure an SPA rewrite (`/index.html`, `200`). See [`aws/template.yaml`](./aws/template.yaml), [`amplify.yml`](./amplify.yml), and [`idea.md`](./idea.md) for architecture details.
+## Screenshots
+
+![Screenshot 1](assets/Screenshot%202026-12-20%20150354.png)
+![Screenshot 2](assets/Screenshot%202026-12-20%20150411.png)
+![Screenshot 3](assets/Screenshot%202026-12-20%20150426.png)
+![Screenshot 4](assets/Screenshot%202026-12-20%20150446.png)
+![Screenshot 5](assets/Screenshot%202026-12-20%20150511.png)
+
