@@ -3,6 +3,8 @@
   <h1>KnotPlace — Shaadi Seating Solver</h1>
   <p>
     <strong>Live App:</strong> <a href="https://knotplace.amplify.app">https://knotplace.amplify.app</a>
+    <br />
+    <strong>Technical Blog (AWS Builder Center):</strong> <a href="https://builder.aws.com/content/3NkLVj9sp3GZAQmVY2zqv607BHo/the-seating-chart-that-survives-a-winter-gale-building-knotplace-on-aws">The Seating Chart That Survives a Winter Gale: Building KnotPlace on AWS</a>
   </p>
   <p>
     An interactive <strong>2D Konva CAD + 3D Three.js (<code>@react-three/fiber</code>) Winter Wedding Seating Simulator, AI Room Scanner &amp; Constraint Solver</strong> built to seat <strong>400+ guests</strong> across thermal comfort, cold draughts, wheelchair accessibility, Mandap sightlines, acoustics, and family-rivalry constraints.
@@ -117,6 +119,7 @@ Deep-link directly into the studio from the landing page (`src/landing/LandingPa
 ## Live Deployment
 
 - **Live AWS Amplify URL:** [https://knotplace.amplify.app](https://knotplace.amplify.app)
+- **Engineering Blog (AWS Builder Center):** [The Seating Chart That Survives a Winter Gale: Building KnotPlace on AWS](https://builder.aws.com/content/3NkLVj9sp3GZAQmVY2zqv607BHo/the-seating-chart-that-survives-a-winter-gale-building-knotplace-on-aws)
 
 ---
 
